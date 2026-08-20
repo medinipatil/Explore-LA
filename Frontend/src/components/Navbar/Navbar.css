@@ -1,0 +1,42 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 10%;
+    background: white;       /* Add this */
+    z-index: 1000;           /* Increase this */
+    box-sizing: border-box;
+}
+.logo{
+    font-size: 2rem;
+    color: black;
+    font-weight: 600;   
+}
+.search-container {
+    display: flex;
+    align-items: center;
+    width: 350px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    padding: 8px 15px;
+    background-color: white;
+}
+
+.search-icon {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.search-bar {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 16px;
+} 
